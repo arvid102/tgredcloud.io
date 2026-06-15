@@ -119,7 +119,7 @@ body{
     </div>
     <div class="opts" id="flowerOpts">
       <div class="opt" data-val="Розы" onclick="pickFlower(this)"><span class="opt-icon">🌹</span><span class="opt-name">Розы</span><span class="opt-hint">Классика</span></div>
-      <div class="opt" data-val="Пионы" onclick="pickFlower(this)"><span class="opt-icon">🌸</span><span class="opt-name">Пионы</span><span class="opt-hint">Уже цветут</span></div>
+      <div class="opt" data-val="Пионы" onclick="pickFlower(this)"><span class="opt-icon">🌸🌼🌹</span><span class="opt-name">Разные</span><span class="opt-hint">Букет из разных цветов</span></div>
       <div class="opt" data-val="Полевые цветы" onclick="pickFlower(this)"><span class="opt-icon">🌼</span><span class="opt-name">Полевые</span><span class="opt-hint">Ромашки</span></div>
       <div class="opt" data-val="Твой вариант" onclick="pickFlower(this)"><span class="opt-icon">💐</span><span class="opt-name">Твой вариант</span><span class="opt-hint">:)</span></div>
       <div class="opt" data-val="Сюрприз" onclick="pickFlower(this)"><span class="opt-icon">❓</span><span class="opt-name">Сюрприз</span><span class="opt-hint">Не скажу какие</span></div>
@@ -196,7 +196,7 @@ body{
   <div class="screen" id="sNo">
     <span class="final-icon">⭐️</span>
     <div class="final-title">Ничего страшного</div>
-    <div class="final-text">Надеюсь, ты хотя бы улыбнулась 🙂<br>Моё приглашение остаётся в силе.</div>
+    <div class="final-text"><br>Моё приглашение остаётся в силе.</div>
     <button class="btn-primary" style="margin-top:32px;" onclick="restart()">Начать заново</button>
   </div>
 
@@ -370,7 +370,7 @@ async function answer(v){
       let herMsg = `${herName}, отлично! 🌹\n\n`;
 
       if(isVague){
-        herMsg += `Спасибо что ответила. Когда будешь готова — напиши, я подстроюсь 🙂`;
+        herMsg += `Спасибо что ответила 🙂`;
       } else {
         herMsg += `Записал — <b>${selDateLabel}</b>.\n`;
         herMsg += `Буду ждать с ${selFlower!=='Без цветов' ? selFlower.toLowerCase() : 'сюрпризом'} 💐\n\n`;
